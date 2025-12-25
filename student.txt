@@ -1,0 +1,5 @@
+CT2021062,Ravindu Dilhan,85,90,88
+CT2021001,Chalaka Nirmal,45,55,60
+CT2021002,Kasun Kalhara,92,95,98
+CT2021067,Sabuddika Bandara,50,57,95
+CT2021065,GAG Wimaladasa,25,65,78
